@@ -1,5 +1,7 @@
 # Carify
 
+[Open the live demo](https://shraiyya.github.io/Portfolio/demos/carify/)
+
 Carify compares what seven 2024 gas, hybrid, and electric vehicles could cost over five years. Start with EPA energy ratings. Then enter dealer, service, insurance, and resale estimates to compare your actual options.
 
 The new ownership planner runs in a browser. It requires no account, API key, or third-party service. This 2026 update was built with AI assistance.
@@ -78,7 +80,7 @@ Failure cases include nuanced negation and ambiguous terms such as “cheap” o
 
 ## Deployment
 
-Serve the five files from `demo/` together on a static host. GitHub Pages supports non-commercial demos on public repositories within [its usage limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits). The local demo uses no hosting account.
+Serve the four files from `demo/` together on a static host. GitHub Pages supports non-commercial demos on public repositories within [its usage limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits). The local demo uses no hosting account.
 
 ## Original project
 
