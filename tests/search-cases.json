@@ -1,0 +1,14 @@
+[
+  {"query":"all wheel drive crossover","expected":[46962,47153]},
+  {"query":"battery electric saloon","expected":[47909]},
+  {"query":"hybrid pickup","expected":[47612]},
+  {"query":"hybrid hatch","expected":[47243]},
+  {"query":"petrol sedan","expected":[47343]},
+  {"query":"four wheel drive truck","expected":[47612,47611]},
+  {"query":"no gas SUV","expected":[46962]},
+  {"query":"Toyota Corolla","expected":[47343]},
+  {"query":"Mazda CX-5","expected":[47153]},
+  {"query":"2025 electric SUV","expected":[]},
+  {"query":"electric pickup","expected":[]},
+  {"query":"motorcycle","expected":[]}
+]

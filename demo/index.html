@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Carify | Ownership cost planner</title><meta name="description" content="Compare five-year vehicle ownership costs using EPA efficiency ratings and your own prices."><link rel="stylesheet" href="styles.css"><script type="module" src="app.mjs"></script></head>
+<body><header><a class="wordmark" href="./">carify<span>.</span></a><nav aria-label="Page sections"><a href="#find">Find vehicles</a><a href="#compare">Compare costs</a><a href="#sources">Sources</a></nav></header>
+<main><section class="intro"><h1>What will it cost to own?</h1><p>Compare gas, hybrid, and electric vehicles against your driving habits and real quotes. Explore seven 2024 vehicles with EPA efficiency ratings.</p></section>
+<section id="find"><h2>Find a vehicle</h2><form id="discovery"><label for="query">Search the catalog</label><div class="search"><input id="query" maxlength="240" type="search" placeholder="Try “all-wheel drive crossover”"><button>Find vehicles</button></div></form>
+<div class="chips" aria-label="Example searches"><button type="button" data-query="electric">Electric</button><button type="button" data-query="hybrid pickup">Hybrid pickup</button><button type="button" data-query="all wheel drive crossover">AWD crossovers</button><button type="button" data-query="">View all</button></div>
+<p id="searchStatus" role="status"></p><ol id="results"></ol></section>
+<section id="compare"><h2>Five-year ownership costs</h2><p>Start with energy. Add your quote for each vehicle to see a complete estimate.</p>
+<form id="costForm"><fieldset id="scenario"><legend>Driving and energy assumptions</legend></fieldset>
+<div id="quotes" class="quotes"></div></form><p id="feedback" role="status"></p>
+<div id="comparison" aria-live="polite"></div><button id="report" type="button">Download comparison</button></section>
+<section id="sources"><h2>Data and limitations</h2><p>Efficiency comes from the EPA and DOE <a href="https://www.fueleconomy.gov/feg/download.shtml">Fuel Economy database</a>. Choose a result to open its original record.</p>
+<p>Energy prices start with illustrative assumptions. Purchase price, resale, repairs, insurance and taxes come from your entries. Real costs vary with driving conditions and quotes.</p>
+<p>For active recalls and vehicle details, visit the official <a href="https://www.nhtsa.gov/recalls">NHTSA recall search</a> or <a href="https://www.nhtsa.gov/vin-decoder">VIN decoder</a>. Search here uses local synonyms and catalog records. No model or network call is required.</p>
+<p><a href="https://www.irjet.net/archives/V9/i9/IRJET-V9I962.pdf">Read the original Carify research paper</a> · <a href="https://github.com/shraiyya/Carify">View the GitHub repository</a></p></section>
+</main><footer>Original project by Team Captivators. This 2026 modernization was developed with AI assistance.</footer></body></html>
